@@ -1187,7 +1187,7 @@ All notable changes to this project will be documented in this file.
 ### Added
 
 - Full xurl-rs implementation — Rust port of Go [xurl](https://github.com/xdevplatform/xurl) CLI by @brettdavies in
-  [#2](https://github.com/brettdavies/xurl-rs/pull/2)
+  [xurl-rs#2](https://github.com/brettdavies/xurl-rs/pull/2)
 - 28 shortcut commands: post, reply, quote, delete, read, search, like, repost, bookmark, follow, block, mute, dm,
   timeline, mentions, whoami, and more
 - Raw API mode: `xr /2/users/me`, `xr -X POST /2/tweets -d '{...}'`
@@ -1206,4 +1206,4 @@ All notable changes to this project will be documented in this file.
 
 ### New Contributors
 
-- @brettdavies made their first contribution in [#2](https://github.com/brettdavies/xurl-rs/pull/2)
+- @brettdavies made their first contribution in [xurl-rs#2](https://github.com/brettdavies/xurl-rs/pull/2)
