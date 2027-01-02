@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.13.1] - 2027-01-02
+
+### Changed
+
+- Change the vendored X API spec to the 2027-01-01 upstream content of 2.175, which edits the description of `GET /2/tweets/{id}`; nothing a command sends or reads changes. by @brettdavies in [#2](https://github.com/brettdavies/xurl-rs/pull/2)
+
+**Full Changelog**: [v4.13.0...v4.13.1](https://github.com/brettdavies/xurl-rs/compare/v4.13.0...v4.13.1)
+
 ## [4.13.0] - 2027-01-01
 
 ### Added

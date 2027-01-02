@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.14.1] - 2027-01-02
+
+### Changed
+
+- Change `API_SPEC_SHA256` and `API_SPEC_DATE` to follow the vendored spec's new content; `API_SPEC_VERSION` stays 2.175. by @brettdavies in [#2](https://github.com/brettdavies/xurl-rs/pull/2)
+
+**Full Changelog**: [xdk-rs-v0.14.0...xdk-rs-v0.14.1](https://github.com/brettdavies/xurl-rs/compare/xdk-rs-v0.14.0...xdk-rs-v0.14.1)
+
 ## [0.14.0] - 2027-01-01
 
 ### Added
