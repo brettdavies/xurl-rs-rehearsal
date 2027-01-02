@@ -48695,7 +48695,7 @@
         ]
       },
       "get": {
-        "description": "Retrieves details of a specific Post by its ID.",
+        "description": "Retrieves details of a specific Post by its ID, including its text, author, and creation time.",
         "operationId": "getPostsById",
         "parameters": [
           {
